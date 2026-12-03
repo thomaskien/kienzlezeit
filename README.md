@@ -65,12 +65,12 @@ Im Normalbetrieb genügt ein Terminal. Bei mehreren Terminals wird das gewünsch
 
 Für den M5Dial gibt es zwei Druckvorlagen: das [Standardgehäuse (3MF)](3D-Druck-Gehaeuse/Kienzlezeit_Box.3mf)
 und das [Gehäuse mit tiefer Unterschale (3MF)](3D-Druck-Gehaeuse/Tiefe%20Unterschale.3mf).
-Die tiefe Unterschale ist für den gemeinsamen Einbau von Gewichten und einem [Raspberry Pi Zero](rpi-zero.jpg) gedacht.
+Die tiefe Unterschale ist für den gemeinsamen Einbau von Gewichten und einem Raspberry Pi Zero gedacht.
 Das Foto des geöffneten Gehäuses zeigt zwei große Sechskantmuttern, die dem Terminal einen festen Stand geben.
 
-| M5Dial im fertigen Tischgehäuse | Geöffnetes Gehäuse mit Beschwerung |
-| --- | --- |
-| [![M5Dial im orangefarbenen Tischgehäuse](docs/terminal-gehaeuse.jpg)](3D-Druck-Geh%C3%A4use.jpeg) | [![Zwei Sechskantmuttern in der tiefen Unterschale](docs/terminal-beschwerung.jpg)](Beschwerung.jpeg) |
+| M5Dial im fertigen Tischgehäuse | Raspberry Pi Zero | Geöffnetes Gehäuse mit Beschwerung |
+| --- | --- | --- |
+| [![M5Dial im orangefarbenen Tischgehäuse](docs/terminal-gehaeuse.jpg)](3D-Druck-Geh%C3%A4use.jpeg) | [![Raspberry Pi Zero neben dem M5Dial](docs/terminal-pi-zero.jpg)](rpi-zero.jpg) | [![Zwei Sechskantmuttern in der tiefen Unterschale](docs/terminal-beschwerung.jpg)](Beschwerung.jpeg) |
 
 ## Server installieren
 
