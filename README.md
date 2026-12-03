@@ -65,8 +65,8 @@ Im Normalbetrieb genügt ein Terminal. Bei mehreren Terminals wird das gewünsch
 
 Für den M5Dial gibt es zwei Druckvorlagen: das [Standardgehäuse (3MF)](3D-Druck-Gehaeuse/Kienzlezeit_Box.3mf)
 und das [Gehäuse mit tiefer Unterschale (3MF)](3D-Druck-Gehaeuse/Tiefe%20Unterschale.3mf).
-Die tiefe Unterschale bietet Platz für zusätzliches Gewicht. Im gezeigten Aufbau sorgen zwei große
-Sechskantmuttern dafür, dass das Terminal beim Vorhalten der RFID-Karte stabil auf dem Tisch steht.
+Die tiefe Unterschale ist für den gemeinsamen Einbau von Gewichten und einem [Raspberry Pi Zero](rpi-zero.jpg) gedacht.
+Das Foto des geöffneten Gehäuses zeigt zwei große Sechskantmuttern, die dem Terminal einen festen Stand geben.
 
 | M5Dial im fertigen Tischgehäuse | Geöffnetes Gehäuse mit Beschwerung |
 | --- | --- |

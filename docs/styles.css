@@ -295,15 +295,29 @@ h1 {
 
 .case-photos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(20, minmax(0, 1fr));
   align-content: center;
-  gap: 12px;
-  padding: 12px;
+  align-items: start;
+  isolation: isolate;
+  padding: clamp(10px, 2vw, 22px);
 }
 
+.case-photos > * { grid-row: 1; }
 .case-photos figure { margin: 0; }
-.case-photos img { border-radius: 8px; }
+.case-photos .case-terminal { grid-column: 1 / 12; }
+.case-photos .case-board { grid-column: 14 / -1; }
+.case-photos .case-weights {
+  grid-column: 10 / -1;
+  margin-block-start: 46%;
+  z-index: 1;
+}
+.case-photos img {
+  border: 2px solid white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.18);
+}
 .case-photos figcaption { margin-top: 6px; color: var(--muted); font-size: 0.9rem; }
+.case-terminal figcaption { max-width: 77%; }
 
 .model-downloads { margin: 12px 0 0; padding-left: 1.15em; }
 .model-downloads a { color: var(--green-dark); font-weight: 650; }
@@ -408,7 +422,6 @@ footer {
   .hero-booking { border-right: 0; }
   .hero-copy { padding-top: 28px; }
   .showcase { padding-inline: 10px; }
-  .case-photos { grid-template-columns: 1fr; }
   .architecture { padding: 22px; }
   .architecture ul { grid-template-columns: 1fr; }
   .footer-inner { align-items: flex-start; flex-direction: column; padding-block: 20px; }
