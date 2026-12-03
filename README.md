@@ -4,7 +4,7 @@
 
 Lokale RFID-Zeiterfassung für kleine Teams mit M5Stack M5Dial, PHP, Apache und SQLite. Das System läuft ohne Cloud-Zwang im eigenen Netzwerk.
 
-**Aktueller Stand:** 17. November 2026<br>
+**Aktueller Stand:** 3. Dezember 2026<br>
 **Autor:** Dr. Thomas Kienzle
 
 ## Versionsstand
@@ -60,6 +60,17 @@ Erforderlich sind:
 - ein lokaler Debian-/Ubuntu-Server oder Kleinrechner mit Apache.
 
 Im Normalbetrieb genügt ein Terminal. Bei mehreren Terminals wird das gewünschte Gerät beim Kartenlogin ausgewählt.
+
+### Tischgehäuse aus dem 3D-Drucker
+
+Für den M5Dial gibt es zwei Druckvorlagen: das [Standardgehäuse (3MF)](3D-Druck-Gehaeuse/Kienzlezeit_Box.3mf)
+und das [Gehäuse mit tiefer Unterschale (3MF)](3D-Druck-Gehaeuse/Tiefe%20Unterschale.3mf).
+Die tiefe Unterschale bietet Platz für zusätzliches Gewicht. Im gezeigten Aufbau sorgen zwei große
+Sechskantmuttern dafür, dass das Terminal beim Vorhalten der RFID-Karte stabil auf dem Tisch steht.
+
+| M5Dial im fertigen Tischgehäuse | Geöffnetes Gehäuse mit Beschwerung |
+| --- | --- |
+| [![M5Dial im orangefarbenen Tischgehäuse](docs/terminal-gehaeuse.jpg)](3D-Druck-Geh%C3%A4use.jpeg) | [![Zwei Sechskantmuttern in der tiefen Unterschale](docs/terminal-beschwerung.jpg)](Beschwerung.jpeg) |
 
 ## Server installieren
 
@@ -326,7 +337,11 @@ Vor der Veröffentlichung müssen insbesondere folgende Punkte geprüft werden:
 - keine realen WLAN-Zugangsdaten, IP-Adressen oder Terminal-Secrets einchecken,
 - SQLite-Dateien, WAL-/SHM-Dateien, Sicherungen und `terminal-secret.key` ausschließen,
 - Test- und Produktivkonfiguration klar trennen,
-- Lizenz und Beitragsregeln festlegen,
+- Beitragsregeln festlegen,
 - die vom Installer eingerichtete HTTPS-Adresse auf dem Zielserver und den HTTPS-Modus des Terminals Ende-zu-Ende testen; HTTP bleibt als optionale Betriebsart erhalten.
 
 Die produktive Datenbank und alle Schlüsseldateien gehören niemals in das Repository.
+
+## Lizenz
+
+Dieses Projekt steht unter der [MIT-Lizenz](LICENSE).

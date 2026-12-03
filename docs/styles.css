@@ -293,6 +293,21 @@ h1 {
   height: auto;
 }
 
+.case-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  gap: 12px;
+  padding: 12px;
+}
+
+.case-photos figure { margin: 0; }
+.case-photos img { border-radius: 8px; }
+.case-photos figcaption { margin-top: 6px; color: var(--muted); font-size: 0.9rem; }
+
+.model-downloads { margin: 12px 0 0; padding-left: 1.15em; }
+.model-downloads a { color: var(--green-dark); font-weight: 650; }
+
 .feature-note {
   min-height: 220px;
   display: flex;
@@ -393,6 +408,7 @@ footer {
   .hero-booking { border-right: 0; }
   .hero-copy { padding-top: 28px; }
   .showcase { padding-inline: 10px; }
+  .case-photos { grid-template-columns: 1fr; }
   .architecture { padding: 22px; }
   .architecture ul { grid-template-columns: 1fr; }
   .footer-inner { align-items: flex-start; flex-direction: column; padding-block: 20px; }
